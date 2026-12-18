@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "AI额度与机器状态监控",
+  "version": "1.0.0",
+  "category": "开发者",
+  "tags": [
+    "AI额度",
+    "监控",
+    "开发者"
+  ],
+  "summary": "多 AI 额度使用率、重置倒计时与机器状态面板",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "多AI使用率重置时间监控、专用机运行状态面板，手动录入。",
+  "entry": "client/dist/index.html",
+  "name": "AI额度与机器状态监控",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ai-quota-monitor"
+}
